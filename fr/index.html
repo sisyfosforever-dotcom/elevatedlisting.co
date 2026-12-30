@@ -733,7 +733,7 @@
       .nav { flex-wrap: wrap; row-gap: .55rem; }
       .nav-links { flex: 1 1 100%; width: 100%; }
       .nav-links .btn { max-width: none; flex: 1 1 auto; font-size: .86rem; padding: .62rem .9rem; }
-      .fgrid { grid-template-columns: 1fr !important; gap: 1rem; }
+      .fgrid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: .7rem; }
       .ftitle { font-size: 1.12rem; }
       .fplace { font-size: .9rem; }
       .logo-text { font-size: 1rem; }
@@ -770,7 +770,7 @@
         <a class="hide-sm" href="#contact">Contact</a>
         <div class="lang" role="navigation" aria-label="Langue"><a href="/" hreflang="en" lang="en" title="English">EN</a><span class="dot" aria-hidden="true">·</span><a href="/sv/" hreflang="sv" lang="sv" title="Svenska">SV</a><span class="dot" aria-hidden="true">·</span><a href="/es/" hreflang="es" lang="es" title="Español">ES</a><span class="dot" aria-hidden="true">·</span><a href="/fr/" hreflang="fr" lang="fr" title="Français" aria-current="page">FR</a><span class="dot" aria-hidden="true">·</span><a href="/vi/" hreflang="vi" lang="vi" title="Tiếng Việt">VI</a><span class="dot" aria-hidden="true">·</span><a href="/fi/" hreflang="fi" lang="fi" title="Suomi">FI</a><span class="dot" aria-hidden="true">·</span><a href="/th/" hreflang="th" lang="th" title="ไทย">TH</a></div>
         <details class="lang-sm"><summary aria-label="Langue: Français">FR</summary><div class="lang-menu"><a href="/" hreflang="en" lang="en">English <span>EN</span></a><a href="/sv/" hreflang="sv" lang="sv">Svenska <span>SV</span></a><a href="/es/" hreflang="es" lang="es">Español <span>ES</span></a><a href="/fr/" hreflang="fr" lang="fr" aria-current="page">Français <span>FR</span></a><a href="/vi/" hreflang="vi" lang="vi">Tiếng Việt <span>VI</span></a><a href="/fi/" hreflang="fi" lang="fi">Suomi <span>FI</span></a><a href="/th/" hreflang="th" lang="th">ไทย <span>TH</span></a></div></details>
-        <a class="navpay" href="/fr/pay" style="color:var(--accent);font-weight:500;margin-right:.75rem">Pay</a><a class="btn btn-buy book" href="#contact" data-msg="Je voudrais le forfait Standard ($249). Voici le lien de mon annonce :">Recevoir mon film</a>
+        <a class="navpay" href="/fr/pay" style="color:var(--accent);font-weight:500;margin-right:.75rem">Payer</a><a class="btn btn-buy book" href="#contact" data-msg="Je voudrais le forfait Standard ($249). Voici le lien de mon annonce :">Recevoir mon film</a>
       </nav>
     </div>
   </header>
@@ -782,27 +782,18 @@
         <div class="eyebrow">Par Luis, depuis la Suède · Films et chansons originales</div>
         <h1>Votre annonce, en court métrage avec sa propre chanson.</h1>
         <p class="hero-lead" style="color:var(--ink);font-weight:400">Je prends les vraies photos de votre logement et j’en fais un film cinématographique, puis j’écris une chanson originale sur le séjour. Vous recevez une version horizontale et une version verticale, prêtes pour votre annonce, votre site et vos réseaux.</p>
-        <p class="hero-offer"><strong>$249, paiement unique.</strong> Vous ne payez qu’après avoir tout reçu — le film terminé, la version verticale et la chanson avec sa licence.</p>
-        <div class="buy-now-panel" id="buy-now">
+        <p class="hero-offer"><strong>$249, en une fois.</strong> Vous recevez le film en full HD, une version verticale pour le téléphone et la chanson avec ses paroles. Vous voyez tout d’abord, et vous ne payez que si vous voulez le garder.</p>
+        <div class="hero-actions">
           <a class="btn btn-buy book" href="#contact" data-msg="Je voudrais le forfait Standard ($249). Voici le lien de mon annonce :">Recevoir mon film — $249</a>
-          <p class="buy-now-methods">Vous ne payez qu’après avoir tout reçu.</p>
-          <p class="buy-now-get">Le film terminé, la version verticale et la chanson avec sa licence — sous 48 heures.</p>
+          <a class="btn btn-ghost" href="#films">Voir d’autres films</a>
         </div>
-        <div class="hero-actions" style="margin-bottom:.5rem">
-          <a class="btn btn-buy book" href="#contact" data-msg="Je voudrais le forfait Standard ($249). Voici le lien de mon annonce :">Recevoir mon film — $249</a>
-          <a class="btn book" href="#contact" data-msg="Bonjour Luis, je voudrais acheter un film Elevated Listing. Voici le lien de mon annonce :">Envoyez-moi le lien de votre annonce</a>
-        </div>
-        <p class="hero-note" id="ai-note"><strong>En toute transparence :</strong> la chanson est créée avec l’aide de l’IA (Suno) et s’accompagne d’une licence commerciale perpétuelle pour promouvoir votre logement. Uniquement de vraies photos. Aucune pièce ni aucun équipement inventé.</p>
+        <p class="hero-note" id="ai-note"><strong>Bon à savoir :</strong> la chanson est écrite pour votre logement avec l’aide de l’IA (Suno). Le film n’utilise que vos vraies photos, donc aucune pièce ni aucun équipement n’est inventé.</p>
         <p class="hero-lead">Pour Airbnb, VRBO et toutes les locations saisonnières, de Marfa et du Hill Country texan jusqu’à un sous-sol à Toronto.</p>
         <div class="work-media hero-film" data-yt="FLXkCJTmrgQ">
           <button type="button" class="yt-facade" aria-label="Lire Elevated Listing - elevatedlisting.co">
             <img src="https://i.ytimg.com/vi/FLXkCJTmrgQ/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="Elevated Listing showreel – film" loading="lazy" decoding="async" />
             <span class="yt-play" aria-hidden="true"></span>
           </button>
-        </div>
-        <div class="hero-actions">
-          <a class="btn btn-buy book" href="#contact" data-msg="Je voudrais le forfait Standard ($249). Voici le lien de mon annonce :">Recevoir mon film — $249</a>
-          <a class="btn btn-ghost" href="#films">Voir d’autres films</a>
         </div>
         <p class="pkg-cue"><a href="#packages">Le même pour votre logement ? Voir l’offre →</a></p>
         <div class="trust">
@@ -867,6 +858,10 @@
         <p class="section-sub">Quelques favoris. Chacun part des photos de l’annonce et d’une chanson écrite pour ce lieu. Touchez une image pour lancer le film.</p>
         <p class="films-real">Ces films n’utilisent que les vraies photos de chaque logement. J’ajoute le mouvement, le rythme et la musique, jamais d’équipements inventés.</p>
         <ul class="fgrid">
+          <li><button class="fcard" type="button" data-yt="MrU4V8dQ9S8" aria-label="Lire Make You Sweat – Toutosen smoke sauna">
+            <span class="fthumb"><img src="https://i.ytimg.com/vi/MrU4V8dQ9S8/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="fplay" aria-hidden="true"></span></span>
+            <span class="ftitle">Make You Sweat</span><span class="fplace">Sauna à fumée Toutosen</span><span class="fcountry">Finlande</span>
+          </button></li>
           <li><button class="fcard" type="button" data-yt="_pLDw5KINKY" aria-label="Lire Ranch&#x27;s World – Montana Hill Guest Ranch, South Cariboo, British Columbia">
             <span class="fthumb"><img src="https://i.ytimg.com/vi/_pLDw5KINKY/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="fplay" aria-hidden="true"></span></span>
             <span class="ftitle">Ranch&#x27;s World</span><span class="fplace">Montana Hill Guest Ranch, South Cariboo, British Columbia</span><span class="fcountry">Canada</span>
@@ -879,22 +874,70 @@
             <span class="fthumb"><img src="https://i.ytimg.com/vi/HJNe1U8_L2w/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="fplay" aria-hidden="true"></span></span>
             <span class="ftitle">Light My Fire</span><span class="fplace">Saugerties Lighthouse B&amp;B, Hudson River, New York</span><span class="fcountry">États-Unis</span>
           </button></li>
+          <li><button class="fcard" type="button" data-yt="KobA6oI4MBc" aria-label="Lire Oklahoma in the Rooms – Montford Inn, Norman, Oklahoma">
+            <span class="fthumb"><img src="https://i.ytimg.com/vi/KobA6oI4MBc/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="fplay" aria-hidden="true"></span></span>
+            <span class="ftitle">Oklahoma in the Rooms</span><span class="fplace">Montford Inn, Norman, Oklahoma</span><span class="fcountry">États-Unis</span>
+          </button></li>
+          <li><button class="fcard" type="button" data-yt="_xR692lDRO8" aria-label="Lire A Hundred and Eighteen Years – William Henry Miller Inn, Ithaca, New York">
+            <span class="fthumb"><img src="https://i.ytimg.com/vi/_xR692lDRO8/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="fplay" aria-hidden="true"></span></span>
+            <span class="ftitle">A Hundred and Eighteen Years</span><span class="fplace">William Henry Miller Inn, Ithaca, New York</span><span class="fcountry">États-Unis</span>
+          </button></li>
+          <li><button class="fcard" type="button" data-yt="eVpduJRzlkk" aria-label="Lire Across the Street from Each Other – Viroqua Heritage Inn, Viroqua, Wisconsin">
+            <span class="fthumb"><img src="https://i.ytimg.com/vi/eVpduJRzlkk/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="fplay" aria-hidden="true"></span></span>
+            <span class="ftitle">Across the Street from Each Other</span><span class="fplace">Viroqua Heritage Inn, Viroqua, Wisconsin</span><span class="fcountry">États-Unis</span>
+          </button></li>
           <li><button class="fcard" type="button" data-yt="Gy5infV4EKY" aria-label="Lire Stardust – Stardust Retreat, Coleman, Texas">
             <span class="fthumb"><img src="https://i.ytimg.com/vi/Gy5infV4EKY/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="fplay" aria-hidden="true"></span></span>
             <span class="ftitle">Stardust</span><span class="fplace">Stardust Retreat, Coleman, Texas</span><span class="fcountry">États-Unis</span>
+          </button></li>
+</ul>
+        <details class="more-films"><summary>D’autres films pour des lieux qui m’ont plu, faits sans que personne me le demande (25)</summary>
+        <ul class="fgrid">
+          <li><button class="fcard" type="button" data-yt="HbzHq8PV1CY" aria-label="Lire Soldier Beans, Then Skiers – Mad River Inn, Waitsfield, Vermont">
+            <span class="fthumb"><img src="https://i.ytimg.com/vi/HbzHq8PV1CY/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="fplay" aria-hidden="true"></span></span>
+            <span class="ftitle">Soldier Beans, Then Skiers</span><span class="fplace">Mad River Inn, Waitsfield, Vermont</span><span class="fcountry">États-Unis</span>
+          </button></li>
+          <li><button class="fcard" type="button" data-yt="ENhAQ_l4-K0" aria-label="Lire Stagecoach Stop and Tavern – Old Stagecoach Inn, Waterbury, Vermont">
+            <span class="fthumb"><img src="https://i.ytimg.com/vi/ENhAQ_l4-K0/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="fplay" aria-hidden="true"></span></span>
+            <span class="ftitle">Stagecoach Stop and Tavern</span><span class="fplace">Old Stagecoach Inn, Waterbury, Vermont</span><span class="fcountry">États-Unis</span>
+          </button></li>
+          <li><button class="fcard" type="button" data-yt="5m1z0gM7e-Q" aria-label="Lire Seven Years of Stewarts – The Stewart Inn, Wausau, Wisconsin">
+            <span class="fthumb"><img src="https://i.ytimg.com/vi/5m1z0gM7e-Q/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="fplay" aria-hidden="true"></span></span>
+            <span class="ftitle">Seven Years of Stewarts</span><span class="fplace">The Stewart Inn, Wausau, Wisconsin</span><span class="fcountry">États-Unis</span>
+          </button></li>
+          <li><button class="fcard" type="button" data-yt="_Xf3LJw7SzA" aria-label="Lire The Piece They Moved – Belva Lockwood Inn, Owego, New York">
+            <span class="fthumb"><img src="https://i.ytimg.com/vi/_Xf3LJw7SzA/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="fplay" aria-hidden="true"></span></span>
+            <span class="ftitle">The Piece They Moved</span><span class="fplace">Belva Lockwood Inn, Owego, New York</span><span class="fcountry">États-Unis</span>
+          </button></li>
+          <li><button class="fcard" type="button" data-yt="AaghCMcEYaw" aria-label="Lire Laura and Barbara&#x27;s Workshops – Greenville Arms 1889 Inn, Greenville, New York">
+            <span class="fthumb"><img src="https://i.ytimg.com/vi/AaghCMcEYaw/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="fplay" aria-hidden="true"></span></span>
+            <span class="ftitle">Laura and Barbara&#x27;s Workshops</span><span class="fplace">Greenville Arms 1889 Inn, Greenville, New York</span><span class="fcountry">États-Unis</span>
+          </button></li>
+          <li><button class="fcard" type="button" data-yt="IB6yMme10lA" aria-label="Lire Next Door to the Company Store – The Company House, Ducktown, Tennessee">
+            <span class="fthumb"><img src="https://i.ytimg.com/vi/IB6yMme10lA/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="fplay" aria-hidden="true"></span></span>
+            <span class="ftitle">Next Door to the Company Store</span><span class="fplace">The Company House, Ducktown, Tennessee</span><span class="fcountry">États-Unis</span>
+          </button></li>
+          <li><button class="fcard" type="button" data-yt="50x8qTrhKIU" aria-label="Lire The Old Master Bedroom – The Guest House, Dexter, Michigan">
+            <span class="fthumb"><img src="https://i.ytimg.com/vi/50x8qTrhKIU/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="fplay" aria-hidden="true"></span></span>
+            <span class="ftitle">The Old Master Bedroom</span><span class="fplace">The Guest House, Dexter, Michigan</span><span class="fcountry">États-Unis</span>
+          </button></li>
+          <li><button class="fcard" type="button" data-yt="CrWQ4iPvgYM" aria-label="Lire The Guests Who Bought the Inn – Heartstone Inn, Eureka Springs, Arkansas">
+            <span class="fthumb"><img src="https://i.ytimg.com/vi/CrWQ4iPvgYM/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="fplay" aria-hidden="true"></span></span>
+            <span class="ftitle">The Guests Who Bought the Inn</span><span class="fplace">Heartstone Inn, Eureka Springs, Arkansas</span><span class="fcountry">États-Unis</span>
+          </button></li>
+          <li><button class="fcard" type="button" data-yt="tNQlsHZkVLk" aria-label="Lire Call Maureen – T.C. Smith Historic Inn, Lake Geneva, Wisconsin">
+            <span class="fthumb"><img src="https://i.ytimg.com/vi/tNQlsHZkVLk/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="fplay" aria-hidden="true"></span></span>
+            <span class="ftitle">Call Maureen</span><span class="fplace">T.C. Smith Historic Inn, Lake Geneva, Wisconsin</span><span class="fcountry">États-Unis</span>
+          </button></li>
+          <li><button class="fcard" type="button" data-yt="7_mZNN5z1OQ" aria-label="Lire Found on Zillow – Port Austin Bed and Breakfast, Port Austin, Michigan">
+            <span class="fthumb"><img src="https://i.ytimg.com/vi/7_mZNN5z1OQ/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="fplay" aria-hidden="true"></span></span>
+            <span class="ftitle">Found on Zillow</span><span class="fplace">Port Austin Bed and Breakfast, Port Austin, Michigan</span><span class="fcountry">États-Unis</span>
           </button></li>
           <li><button class="fcard" type="button" data-yt="A4msgpOs3TA" aria-label="Lire Too Much Mirror – Notestone Reserve, Hocking Hills, Ohio">
             <span class="fthumb"><img src="https://i.ytimg.com/vi/A4msgpOs3TA/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="fplay" aria-hidden="true"></span></span>
             <span class="ftitle">Too Much Mirror</span><span class="fplace">Notestone Reserve, Hocking Hills, Ohio</span><span class="fcountry">États-Unis</span>
           </button></li>
-        </ul>
-        <details class="more-films"><summary>D’autres films pour des lieux qui m’ont plu, faits sans que personne me le demande (15)</summary>
-        <ul class="fgrid">
-          <li><button class="fcard" type="button" data-yt="MrU4V8dQ9S8" aria-label="Lire Make You Sweat – Toutosen smoke sauna">
-            <span class="fthumb"><img src="https://i.ytimg.com/vi/MrU4V8dQ9S8/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="fplay" aria-hidden="true"></span></span>
-            <span class="ftitle">Make You Sweat</span><span class="fplace">Sauna à fumée Toutosen</span><span class="fcountry">Finlande</span>
-          </button></li>
-          <li><button class="fcard" type="button" data-yt="QS8EtZkXTr4" aria-label="Lire Purple Row – Lavender Row B&amp;B, Outram, Otago">
+                    <li><button class="fcard" type="button" data-yt="QS8EtZkXTr4" aria-label="Lire Purple Row – Lavender Row B&amp;B, Outram, Otago">
             <span class="fthumb"><img src="https://i.ytimg.com/vi/QS8EtZkXTr4/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="fplay" aria-hidden="true"></span></span>
             <span class="ftitle">Purple Row</span><span class="fplace">Lavender Row B&amp;B, Outram, Otago</span><span class="fcountry">Nouvelle-Zélande</span>
           </button></li>
@@ -1142,13 +1185,13 @@
           <svg class="jthread" viewBox="0 0 100 1000" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M50 0 C 90 100, 10 200, 50 300 S 90 500, 50 600 S 10 800, 50 1000"/></svg>
           <ol class="jlist">
           <li class="jstep reveal"><span class="jicon" aria-hidden="true"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="22"/><path d="M27 22 L44 32 L27 42 Z"/></svg></span><span class="jnum" aria-hidden="true">1</span>
-            <h3>Choisissez votre formule</h3><p>Le Standard est à $249. L’Elevated à $499. Le sur-mesure est tarifé sur devis.</p></li>
+            <h3>Envoyez-moi le lien de votre annonce</h3><p>Utilisez le formulaire plus bas, ou écrivez-moi simplement. Si je vous ai déjà envoyé un film, il suffit de répondre à cet e-mail.</p></li>
           <li class="jstep reveal"><span class="jicon" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M14 34 L27 46 L50 18"/></svg></span><span class="jnum" aria-hidden="true">2</span>
-            <h3>Vous recevez le film d’abord</h3><p>Je vous envoie d’abord le pack complet — le film HD, la chanson et les fichiers. Vous ne payez qu’une fois que vous l’avez. Le Standard est à $249 ; l’Elevated à $499 ; le sur-mesure au prix convenu.</p></li>
+            <h3>Je fais votre film et votre chanson</h3><p>Je monte le film à partir de vos propres photos et j’écris une chanson sur votre logement. Le Standard est à $249. Si vous voulez un film plus long, l’Elevated est à $499.</p></li>
           <li class="jstep reveal"><span class="jicon" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M10 22 L32 36 L54 22"/><rect x="10" y="18" width="44" height="30" rx="4"/></svg></span><span class="jnum" aria-hidden="true">3</span>
-            <h3>Vos films en 48 heures</h3><p>Sous 48 heures : le film en full HD sans filigrane, une version verticale pour les Reels et la chanson en MP3. Un petit détail à changer ? Une série de retouches est comprise.</p></li>
+            <h3>Vous le voyez d’abord</h3><p>Sous 48 heures, vous recevez le film en full HD sans filigrane, une version verticale pour le téléphone et la chanson en MP3. Un petit détail à changer ? Une série de retouches est comprise.</p></li>
                     <li class="jstep reveal"><span class="jicon" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M32 50 C14 38 10 28 18 20 C24 14 30 18 32 23 C34 18 40 14 46 20 C54 28 50 38 32 50 Z"/></svg></span><span class="jnum" aria-hidden="true">4</span>
-            <h3>Partagez-le partout</h3><p>Utilisez-le sur votre propre site et vos pages de réservation directe, Instagram et Reels, TikTok, YouTube, dans vos pubs et en print. Airbnb et VRBO prennent en charge la vidéo de façon inégale : vérifiez ce que votre annonce accepte. Après paiement, le film est à vous, et la chanson est fournie avec une licence commerciale perpétuelle pour votre logement.</p></li>
+            <h3>Vous ne payez que si vous le gardez</h3><p>S’il vous convient, vous payez une fois, par Western Union ou en crypto. Je vous envoie les détails de paiement depuis luis@elevatedlisting.co, pour que vous sachiez toujours que c’est bien moi. Ensuite, le film est à vous : partagez-le sur votre site, vos réseaux et partout où vous présentez votre logement.</p></li>
           </ol>
         </div>
         <p class="jnote">Des questions ? Écrivez-moi. C’est un vrai humain qui répond : moi, Luis.</p>
@@ -1236,8 +1279,8 @@
         <div class="paynote">
           <h3>Ce que vous recevez</h3>
           <p>Le film terminé, la version verticale et la chanson sous licence sont livrés sous 48 heures.</p>
-          <h3>Licence commerciale complète du film et de la chanson</h3>
-          <p>Une fois payé, le film terminé est à vous : Luis vous cède tous les droits qu’il détient sur le film, le montage et les paroles qu’il a écrites. La chanson est créée avec Suno sur un abonnement payant Pro ou Premier, et le fichier que vous recevez est un téléchargement officiel Suno ; les remixes de chansons d’autres utilisateurs ne sont jamais utilisés. Selon les conditions Suno (en vigueur depuis le 3 septembre 2026), vous recevez tous les droits que Luis détient sur la chanson, plus une licence perpétuelle, mondiale et libre de redevances pour l’utiliser commercialement et promouvoir le logement (site, réseaux, OTA qui acceptent la vidéo, pubs, print) sans frais supplémentaires. Comme la chanson est générée par IA, personne ne peut garantir qu’un droit d’auteur existe sur elle ni qu’aucune chanson similaire n’existe ailleurs, et chaque plateforme applique ses propres règles à la musique IA. Par défaut, je peux montrer le film dans mon portfolio ; pour refuser, il suffit de m’écrire. Détails dans les <a href="/fr/terms" style="color:var(--accent)">conditions</a>.</p>
+          <h3>Utiliser le film et la chanson</h3>
+          <p>Une fois que vous avez payé, le film terminé est à vous. La chanson est fournie avec une licence qui vous permet de l’utiliser pour promouvoir votre logement, pour toujours et sans frais supplémentaires. La chanson est créée avec l’IA (Suno), je ne peux donc pas promettre qu’il n’existe pas de chanson semblable ailleurs. Si vous préférez que je ne montre pas votre film sur ce site, écrivez-moi simplement. Tous les détails sont dans les <a href="/fr/terms" style="color:var(--accent)">conditions</a>.</p>
           <div class="paycallout" id="pay-now">
           <h3>Vous ne payez qu’après avoir tout reçu</h3>
           <p>Je vous envoie d’abord le pack complet — le film HD, la chanson et les fichiers. Vous ne payez qu’une fois que vous l’avez. Le Standard est à $249, l’Elevated à $499, ou le prix sur mesure convenu.</p>
@@ -1245,12 +1288,24 @@
           <p class="pp-cta"><a class="btn btn-buy book" href="#contact" data-msg="Je voudrais le forfait Standard ($249). Voici le lien de mon annonce :">Recevoir mon film — $249</a></p>
           <p class="buy-now-methods">Vous ne payez qu’après avoir tout reçu.</p>
           
-          <p class="small">Le paiement direct par carte arrive bientôt. Plus d’infos sur <a href="/fr/pay">elevatedlisting.co/fr/pay</a>.</p>
+          <p class="small">Comment payer : <a href="/fr/pay">elevatedlisting.co/fr/pay</a>.</p>
           </div>
         </div>
 
         <div class="faq" id="faq">
           <h3>Questions fréquentes des hôtes</h3>
+          <details>
+            <summary>Qu’est-ce que je reçois ?</summary>
+            <p>Le film en full HD (horizontal, 16:9), une version verticale pour le téléphone et les Reels, la chanson en MP3 avec ses paroles, et une série de petites retouches. Tout arrive sous 48 heures, avant que vous ne payiez quoi que ce soit. Le Standard est à $249. L’Elevated est à $499 et ajoute un film plus long, des versions courtes pour la pub, trois séries de retouches et une deuxième version de la chanson.</p>
+          </details>
+          <details>
+            <summary>Et si le film ne me plaît pas ?</summary>
+            <p>Alors vous ne payez rien. Vous ne payez que si vous voulez garder le film. Si quelque chose ne va pas tout à fait, dites-le-moi et je le corrige avec la série de retouches comprise.</p>
+          </details>
+          <details>
+            <summary>Puis-je ne plus recevoir vos e-mails ?</summary>
+            <p>Oui. Si vous avez reçu un e-mail de ma part et n’en voulez plus, répondez STOP, ou écrivez à <a href="mailto:luis@elevatedlisting.co?subject=STOP" style="color:var(--accent)">luis@elevatedlisting.co</a> avec STOP en objet, et je ne vous recontacterai plus. Si j’ai fait un film de votre logement sans que vous le demandiez et que vous voulez qu’il soit retiré, écrivez-moi et je le retire.</p>
+          </details>
           <details>
             <summary>Où puis-je utiliser le film ?</summary>
             <p>Partout où vous faites la promotion du logement : votre propre site, Instagram, TikTok, Facebook, YouTube, la publicité et l’imprimé, ainsi que les plateformes de réservation qui acceptent la vidéo. Airbnb ne prend en charge la vidéo dans les annonces que de façon limitée, alors vérifiez ce que votre plateforme accepte. La version verticale est faite pour les Reels et les Stories.</p>
@@ -1269,7 +1324,7 @@
           </details>
           <details>
             <summary>Comment payer ?</summary>
-            <p>Par Western Union (retrait d’espèces au Laos ; le bénéficiaire est MATS LUDVIG LINDBERG) ou en crypto dans n’importe quelle monnaie, y compris les stablecoins comme l’USDC. Répondez ou utilisez le formulaire de contact, et je vous envoie les détails. Le Standard est à $249, l’Elevated à $499, et le sur-mesure au prix convenu. Le paiement direct par carte arrive bientôt. Plus d’infos sur <a href="/fr/pay" style="color:var(--accent)">elevatedlisting.co/fr/pay</a>.</p>
+            <p>Par Western Union (retrait d’espèces au Laos ; le bénéficiaire est MATS LUDVIG LINDBERG) ou en crypto dans n’importe quelle monnaie, y compris les stablecoins comme l’USDC. Répondez ou utilisez le formulaire de contact, et je vous envoie les détails. Le Standard est à $249, l’Elevated à $499, et le sur-mesure au prix convenu. Plus d’infos sur <a href="/fr/pay" style="color:var(--accent)">elevatedlisting.co/fr/pay</a>.</p>
           </details>
         </div>
       </div>
@@ -1306,8 +1361,8 @@
                 <input id="c-email" name="email" type="email" autocomplete="email" required />
               </div>
               <div class="field">
-                <label for="c-listing">Lien de l’annonce</label>
-                <input id="c-listing" name="listing_url" type="url" required placeholder="https://www.airbnb.com/rooms/…" />
+                <label for="c-listing">Lien de l’annonce <span style="color:var(--mute);font-weight:300;text-transform:none;letter-spacing:0">(facultatif)</span></label>
+                <input id="c-listing" name="listing_url" type="url" placeholder="https://www.airbnb.com/rooms/…" />
               </div>
                                           <div class="field">
                 <label>Pourquoi vous écrivez</label>
@@ -1336,6 +1391,7 @@
               </div>
               <button class="btn" type="submit">Envoyez-moi le lien de votre annonce</button>
               <p class="note">Arrive directement dans la boîte de réception d’Elevated Listing. Ou écrivez à <a href="mailto:luis@elevatedlisting.co" style="color:var(--accent)">luis@elevatedlisting.co</a>.</p>
+              <p class="note privacy-note">Je n’utilise ce que vous m’envoyez que pour vous répondre et faire votre film. Je ne vends jamais vos données. <a href="/privacy" style="color:var(--accent)">Politique de confidentialité</a>.</p>
             </div>
             <p class="thanks">Bien reçu ! Je vous réponds depuis luis@elevatedlisting.co.</p>
           </form>

@@ -730,7 +730,7 @@
       .nav { flex-wrap: wrap; row-gap: .55rem; }
       .nav-links { flex: 1 1 100%; width: 100%; }
       .nav-links .btn { max-width: none; flex: 1 1 auto; font-size: .86rem; padding: .62rem .9rem; }
-      .fgrid { grid-template-columns: 1fr !important; gap: 1rem; }
+      .fgrid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: .7rem; }
       .ftitle { font-size: 1.12rem; }
       .fplace { font-size: .9rem; }
       .logo-text { font-size: 1rem; }
@@ -767,7 +767,7 @@
         <a class="hide-sm" href="#contact">ติดต่อ</a>
         <div class="lang" role="navigation" aria-label="ภาษา"><a href="/" hreflang="en" lang="en" title="English">EN</a><span class="dot" aria-hidden="true">·</span><a href="/sv/" hreflang="sv" lang="sv" title="Svenska">SV</a><span class="dot" aria-hidden="true">·</span><a href="/es/" hreflang="es" lang="es" title="Español">ES</a><span class="dot" aria-hidden="true">·</span><a href="/fr/" hreflang="fr" lang="fr" title="Français">FR</a><span class="dot" aria-hidden="true">·</span><a href="/vi/" hreflang="vi" lang="vi" title="Tiếng Việt">VI</a><span class="dot" aria-hidden="true">·</span><a href="/fi/" hreflang="fi" lang="fi" title="Suomi">FI</a><span class="dot" aria-hidden="true">·</span><a href="/th/" hreflang="th" lang="th" title="ไทย" aria-current="page">TH</a></div>
         <details class="lang-sm"><summary aria-label="ภาษา: ไทย">TH</summary><div class="lang-menu"><a href="/" hreflang="en" lang="en">English <span>EN</span></a><a href="/sv/" hreflang="sv" lang="sv">Svenska <span>SV</span></a><a href="/es/" hreflang="es" lang="es">Español <span>ES</span></a><a href="/fr/" hreflang="fr" lang="fr">Français <span>FR</span></a><a href="/vi/" hreflang="vi" lang="vi">Tiếng Việt <span>VI</span></a><a href="/fi/" hreflang="fi" lang="fi">Suomi <span>FI</span></a><a href="/th/" hreflang="th" lang="th" aria-current="page">ไทย <span>TH</span></a></div></details>
-        <a class="navpay" href="/th/pay" style="color:var(--accent);font-weight:500;margin-right:.75rem">Pay</a><a class="btn btn-buy book" href="#contact" data-msg="อยากได้แพ็กเกจ Standard ($249) นี่คือลิงก์ประกาศ:">รับวิดีโอ</a>
+        <a class="navpay" href="/th/pay" style="color:var(--accent);font-weight:500;margin-right:.75rem">ชำระเงิน</a><a class="btn btn-buy book" href="#contact" data-msg="อยากได้แพ็กเกจ Standard ($249) นี่คือลิงก์ประกาศ:">รับวิดีโอ</a>
       </nav>
     </div>
   </header>
@@ -779,27 +779,18 @@
         <div class="eyebrow">โดย Luis จากสวีเดน · วิดีโอและเพลงแต่งเอง</div>
         <h1>ประกาศที่พักของคุณ ในรูปหนังสั้นพร้อมเพลงของตัวเอง</h1>
         <p class="hero-lead" style="color:var(--ink);font-weight:400">ผมนำรูปถ่ายจริงของที่พักคุณมาทำเป็นวิดีโอสไตล์ภาพยนตร์ แล้วแต่งเพลงต้นฉบับเกี่ยวกับการเข้าพักที่นั่น คุณจะได้ทั้งเวอร์ชันแนวนอนและแนวตั้ง พร้อมใช้กับประกาศ เว็บไซต์ และโซเชียล</p>
-        <p class="hero-offer"><strong>$249 จ่ายครั้งเดียว</strong> คุณจ่ายหลังจากได้รับทุกอย่างแล้วเท่านั้น — วิดีโอฉบับสมบูรณ์ เวอร์ชันแนวตั้ง และเพลงพร้อมสิทธิ์ใช้งาน</p>
-        <div class="buy-now-panel" id="buy-now">
+        <p class="hero-offer"><strong>$249 จ่ายครั้งเดียว</strong> คุณจะได้วิดีโอ Full HD เวอร์ชันแนวตั้งสำหรับมือถือ และเพลงพร้อมเนื้อร้อง คุณได้ดูก่อนทั้งหมด และจ่ายก็ต่อเมื่ออยากเก็บไว้</p>
+        <div class="hero-actions">
           <a class="btn btn-buy book" href="#contact" data-msg="อยากได้แพ็กเกจ Standard ($249) นี่คือลิงก์ประกาศ:">รับวิดีโอ — $249</a>
-          <p class="buy-now-methods">คุณจ่ายหลังจากได้รับทุกอย่างแล้วเท่านั้น</p>
-          <p class="buy-now-get">วิดีโอฉบับสมบูรณ์ เวอร์ชันแนวตั้ง และเพลงพร้อมสิทธิ์ใช้งาน — ภายใน 48 ชั่วโมง</p>
+          <a class="btn btn-ghost" href="#films">ดูผลงานเพิ่ม</a>
         </div>
-        <div class="hero-actions" style="margin-bottom:.5rem">
-          <a class="btn btn-buy book" href="#contact" data-msg="อยากได้แพ็กเกจ Standard ($249) นี่คือลิงก์ประกาศ:">รับวิดีโอ — $249</a>
-          <a class="btn book" href="#contact" data-msg="สวัสดี Luis อยากซื้อวิดีโอ Elevated Listing นี่คือลิงก์ประกาศ:">ส่งลิงก์ประกาศที่พักมาให้ผม</a>
-        </div>
-        <p class="hero-note" id="ai-note"><strong>บอกกันตรงๆ:</strong> เพลงทำโดยใช้ AI ช่วย (Suno) และมาพร้อมสิทธิ์ใช้งานเชิงพาณิชย์แบบถาวรสำหรับโปรโมตที่พักของคุณ ใช้รูปจริงเท่านั้น ไม่มีห้องหรือสิ่งอำนวยความสะดวกที่แต่งขึ้นเอง</p>
+        <p class="hero-note" id="ai-note"><strong>บอกไว้ก่อน:</strong> เพลงเขียนขึ้นเพื่อที่พักของคุณโดยใช้ AI (Suno) ช่วย วิดีโอใช้เฉพาะรูปจริงของคุณ จึงไม่มีการแต่งห้องหรือสิ่งอำนวยความสะดวกขึ้นมาเอง</p>
         <p class="hero-lead">สำหรับ Airbnb, VRBO และบ้านพักให้เช่าระยะสั้นทุกแบบ ตั้งแต่ Marfa กับ Hill Country ในเท็กซัส ไปจนถึงห้องใต้ดินในโตรอนโต</p>
         <div class="work-media hero-film" data-yt="FLXkCJTmrgQ">
           <button type="button" class="yt-facade" aria-label="เล่น Elevated Listing - elevatedlisting.co">
             <img src="https://i.ytimg.com/vi/FLXkCJTmrgQ/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="Elevated Listing showreel – วิดีโอ" loading="lazy" decoding="async" />
             <span class="yt-play" aria-hidden="true"></span>
           </button>
-        </div>
-        <div class="hero-actions">
-          <a class="btn btn-buy book" href="#contact" data-msg="อยากได้แพ็กเกจ Standard ($249) นี่คือลิงก์ประกาศ:">รับวิดีโอ — $249</a>
-          <a class="btn btn-ghost" href="#films">ดูผลงานเพิ่ม</a>
         </div>
         <p class="pkg-cue"><a href="#packages">อยากได้แบบนี้ให้ที่พักคุณบ้างไหม? ดูรายละเอียด →</a></p>
         <div class="trust">
@@ -863,6 +854,10 @@
         <h2 class="section-title">ผลงานคัดสรร</h2>
         <p class="section-sub">ผลงานโปรดไม่กี่ชิ้น ทุกชิ้นเริ่มจากรูปในประกาศของที่พักเอง กับเพลงที่แต่งให้ที่นั่นโดยเฉพาะ แตะที่รูปเพื่อดูได้เลย</p>
         <ul class="fgrid">
+          <li><button class="fcard" type="button" data-yt="MrU4V8dQ9S8" aria-label="เล่น Make You Sweat – Toutosen smoke sauna">
+            <span class="fthumb"><img src="https://i.ytimg.com/vi/MrU4V8dQ9S8/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="fplay" aria-hidden="true"></span></span>
+            <span class="ftitle">Make You Sweat</span><span class="fplace">ซาวน่ารมควัน Toutosen</span><span class="fcountry">ฟินแลนด์</span>
+          </button></li>
           <li><button class="fcard" type="button" data-yt="_pLDw5KINKY" aria-label="เล่น Ranch&#x27;s World – Montana Hill Guest Ranch, South Cariboo, British Columbia">
             <span class="fthumb"><img src="https://i.ytimg.com/vi/_pLDw5KINKY/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="fplay" aria-hidden="true"></span></span>
             <span class="ftitle">Ranch&#x27;s World</span><span class="fplace">Montana Hill Guest Ranch, South Cariboo, British Columbia</span><span class="fcountry">แคนาดา</span>
@@ -875,22 +870,70 @@
             <span class="fthumb"><img src="https://i.ytimg.com/vi/HJNe1U8_L2w/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="fplay" aria-hidden="true"></span></span>
             <span class="ftitle">Light My Fire</span><span class="fplace">Saugerties Lighthouse B&amp;B, Hudson River, New York</span><span class="fcountry">สหรัฐฯ</span>
           </button></li>
+          <li><button class="fcard" type="button" data-yt="KobA6oI4MBc" aria-label="เล่น Oklahoma in the Rooms – Montford Inn, Norman, Oklahoma">
+            <span class="fthumb"><img src="https://i.ytimg.com/vi/KobA6oI4MBc/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="fplay" aria-hidden="true"></span></span>
+            <span class="ftitle">Oklahoma in the Rooms</span><span class="fplace">Montford Inn, Norman, Oklahoma</span><span class="fcountry">สหรัฐฯ</span>
+          </button></li>
+          <li><button class="fcard" type="button" data-yt="_xR692lDRO8" aria-label="เล่น A Hundred and Eighteen Years – William Henry Miller Inn, Ithaca, New York">
+            <span class="fthumb"><img src="https://i.ytimg.com/vi/_xR692lDRO8/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="fplay" aria-hidden="true"></span></span>
+            <span class="ftitle">A Hundred and Eighteen Years</span><span class="fplace">William Henry Miller Inn, Ithaca, New York</span><span class="fcountry">สหรัฐฯ</span>
+          </button></li>
+          <li><button class="fcard" type="button" data-yt="eVpduJRzlkk" aria-label="เล่น Across the Street from Each Other – Viroqua Heritage Inn, Viroqua, Wisconsin">
+            <span class="fthumb"><img src="https://i.ytimg.com/vi/eVpduJRzlkk/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="fplay" aria-hidden="true"></span></span>
+            <span class="ftitle">Across the Street from Each Other</span><span class="fplace">Viroqua Heritage Inn, Viroqua, Wisconsin</span><span class="fcountry">สหรัฐฯ</span>
+          </button></li>
           <li><button class="fcard" type="button" data-yt="Gy5infV4EKY" aria-label="เล่น Stardust – Stardust Retreat, Coleman, Texas">
             <span class="fthumb"><img src="https://i.ytimg.com/vi/Gy5infV4EKY/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="fplay" aria-hidden="true"></span></span>
             <span class="ftitle">Stardust</span><span class="fplace">Stardust Retreat, Coleman, Texas</span><span class="fcountry">สหรัฐฯ</span>
+          </button></li>
+</ul>
+        <details class="more-films"><summary>วิดีโอเพิ่มเติมที่ผมทำให้ที่พักที่ชอบ ก่อนที่ใครจะขอ (25)</summary>
+        <ul class="fgrid">
+          <li><button class="fcard" type="button" data-yt="HbzHq8PV1CY" aria-label="เล่น Soldier Beans, Then Skiers – Mad River Inn, Waitsfield, Vermont">
+            <span class="fthumb"><img src="https://i.ytimg.com/vi/HbzHq8PV1CY/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="fplay" aria-hidden="true"></span></span>
+            <span class="ftitle">Soldier Beans, Then Skiers</span><span class="fplace">Mad River Inn, Waitsfield, Vermont</span><span class="fcountry">สหรัฐฯ</span>
+          </button></li>
+          <li><button class="fcard" type="button" data-yt="ENhAQ_l4-K0" aria-label="เล่น Stagecoach Stop and Tavern – Old Stagecoach Inn, Waterbury, Vermont">
+            <span class="fthumb"><img src="https://i.ytimg.com/vi/ENhAQ_l4-K0/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="fplay" aria-hidden="true"></span></span>
+            <span class="ftitle">Stagecoach Stop and Tavern</span><span class="fplace">Old Stagecoach Inn, Waterbury, Vermont</span><span class="fcountry">สหรัฐฯ</span>
+          </button></li>
+          <li><button class="fcard" type="button" data-yt="5m1z0gM7e-Q" aria-label="เล่น Seven Years of Stewarts – The Stewart Inn, Wausau, Wisconsin">
+            <span class="fthumb"><img src="https://i.ytimg.com/vi/5m1z0gM7e-Q/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="fplay" aria-hidden="true"></span></span>
+            <span class="ftitle">Seven Years of Stewarts</span><span class="fplace">The Stewart Inn, Wausau, Wisconsin</span><span class="fcountry">สหรัฐฯ</span>
+          </button></li>
+          <li><button class="fcard" type="button" data-yt="_Xf3LJw7SzA" aria-label="เล่น The Piece They Moved – Belva Lockwood Inn, Owego, New York">
+            <span class="fthumb"><img src="https://i.ytimg.com/vi/_Xf3LJw7SzA/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="fplay" aria-hidden="true"></span></span>
+            <span class="ftitle">The Piece They Moved</span><span class="fplace">Belva Lockwood Inn, Owego, New York</span><span class="fcountry">สหรัฐฯ</span>
+          </button></li>
+          <li><button class="fcard" type="button" data-yt="AaghCMcEYaw" aria-label="เล่น Laura and Barbara&#x27;s Workshops – Greenville Arms 1889 Inn, Greenville, New York">
+            <span class="fthumb"><img src="https://i.ytimg.com/vi/AaghCMcEYaw/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="fplay" aria-hidden="true"></span></span>
+            <span class="ftitle">Laura and Barbara&#x27;s Workshops</span><span class="fplace">Greenville Arms 1889 Inn, Greenville, New York</span><span class="fcountry">สหรัฐฯ</span>
+          </button></li>
+          <li><button class="fcard" type="button" data-yt="IB6yMme10lA" aria-label="เล่น Next Door to the Company Store – The Company House, Ducktown, Tennessee">
+            <span class="fthumb"><img src="https://i.ytimg.com/vi/IB6yMme10lA/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="fplay" aria-hidden="true"></span></span>
+            <span class="ftitle">Next Door to the Company Store</span><span class="fplace">The Company House, Ducktown, Tennessee</span><span class="fcountry">สหรัฐฯ</span>
+          </button></li>
+          <li><button class="fcard" type="button" data-yt="50x8qTrhKIU" aria-label="เล่น The Old Master Bedroom – The Guest House, Dexter, Michigan">
+            <span class="fthumb"><img src="https://i.ytimg.com/vi/50x8qTrhKIU/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="fplay" aria-hidden="true"></span></span>
+            <span class="ftitle">The Old Master Bedroom</span><span class="fplace">The Guest House, Dexter, Michigan</span><span class="fcountry">สหรัฐฯ</span>
+          </button></li>
+          <li><button class="fcard" type="button" data-yt="CrWQ4iPvgYM" aria-label="เล่น The Guests Who Bought the Inn – Heartstone Inn, Eureka Springs, Arkansas">
+            <span class="fthumb"><img src="https://i.ytimg.com/vi/CrWQ4iPvgYM/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="fplay" aria-hidden="true"></span></span>
+            <span class="ftitle">The Guests Who Bought the Inn</span><span class="fplace">Heartstone Inn, Eureka Springs, Arkansas</span><span class="fcountry">สหรัฐฯ</span>
+          </button></li>
+          <li><button class="fcard" type="button" data-yt="tNQlsHZkVLk" aria-label="เล่น Call Maureen – T.C. Smith Historic Inn, Lake Geneva, Wisconsin">
+            <span class="fthumb"><img src="https://i.ytimg.com/vi/tNQlsHZkVLk/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="fplay" aria-hidden="true"></span></span>
+            <span class="ftitle">Call Maureen</span><span class="fplace">T.C. Smith Historic Inn, Lake Geneva, Wisconsin</span><span class="fcountry">สหรัฐฯ</span>
+          </button></li>
+          <li><button class="fcard" type="button" data-yt="7_mZNN5z1OQ" aria-label="เล่น Found on Zillow – Port Austin Bed and Breakfast, Port Austin, Michigan">
+            <span class="fthumb"><img src="https://i.ytimg.com/vi/7_mZNN5z1OQ/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="fplay" aria-hidden="true"></span></span>
+            <span class="ftitle">Found on Zillow</span><span class="fplace">Port Austin Bed and Breakfast, Port Austin, Michigan</span><span class="fcountry">สหรัฐฯ</span>
           </button></li>
           <li><button class="fcard" type="button" data-yt="A4msgpOs3TA" aria-label="เล่น Too Much Mirror – Notestone Reserve, Hocking Hills, Ohio">
             <span class="fthumb"><img src="https://i.ytimg.com/vi/A4msgpOs3TA/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="fplay" aria-hidden="true"></span></span>
             <span class="ftitle">Too Much Mirror</span><span class="fplace">Notestone Reserve, Hocking Hills, Ohio</span><span class="fcountry">สหรัฐฯ</span>
           </button></li>
-        </ul>
-        <details class="more-films"><summary>วิดีโอเพิ่มเติมที่ผมทำให้ที่พักที่ชอบ ก่อนที่ใครจะขอ (15)</summary>
-        <ul class="fgrid">
-          <li><button class="fcard" type="button" data-yt="MrU4V8dQ9S8" aria-label="เล่น Make You Sweat – Toutosen smoke sauna">
-            <span class="fthumb"><img src="https://i.ytimg.com/vi/MrU4V8dQ9S8/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="fplay" aria-hidden="true"></span></span>
-            <span class="ftitle">Make You Sweat</span><span class="fplace">ซาวน่ารมควัน Toutosen</span><span class="fcountry">ฟินแลนด์</span>
-          </button></li>
-          <li><button class="fcard" type="button" data-yt="QS8EtZkXTr4" aria-label="เล่น Purple Row – Lavender Row B&amp;B, Outram, Otago">
+                    <li><button class="fcard" type="button" data-yt="QS8EtZkXTr4" aria-label="เล่น Purple Row – Lavender Row B&amp;B, Outram, Otago">
             <span class="fthumb"><img src="https://i.ytimg.com/vi/QS8EtZkXTr4/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="fplay" aria-hidden="true"></span></span>
             <span class="ftitle">Purple Row</span><span class="fplace">Lavender Row B&amp;B, Outram, Otago</span><span class="fcountry">นิวซีแลนด์</span>
           </button></li>
@@ -1138,13 +1181,13 @@
           <svg class="jthread" viewBox="0 0 100 1000" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M50 0 C 90 100, 10 200, 50 300 S 90 500, 50 600 S 10 800, 50 1000"/></svg>
           <ol class="jlist">
           <li class="jstep reveal"><span class="jicon" aria-hidden="true"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="22"/><path d="M27 22 L44 32 L27 42 Z"/></svg></span><span class="jnum" aria-hidden="true">1</span>
-            <h3>เลือกแพ็กเกจ</h3><p>Standard $249. Elevated $499. งานสั่งทำคิดราคาเมื่อคุยกัน</p></li>
+            <h3>ส่งลิงก์ประกาศมาให้ผม</h3><p>ใช้แบบฟอร์มด้านล่าง หรือส่งอีเมลมาหาผมก็ได้ ถ้าผมส่งวิดีโอให้คุณไปแล้ว แค่ตอบกลับอีเมลฉบับนั้น</p></li>
           <li class="jstep reveal"><span class="jicon" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M14 34 L27 46 L50 18"/></svg></span><span class="jnum" aria-hidden="true">2</span>
-            <h3>ได้วิดีโอก่อน</h3><p>ผมส่งแพ็กเกจทั้งหมดให้ก่อน — วิดีโอ HD เพลง และไฟล์ คุณจ่ายเมื่อได้รับแล้วเท่านั้น แพ็กเกจ Standard $249; Elevated $499; งานสั่งทำตามราคาที่ตกลงกัน</p></li>
+            <h3>ผมทำวิดีโอและเพลงให้คุณ</h3><p>ผมตัดต่อวิดีโอจากรูปของคุณเอง และเขียนเพลงเกี่ยวกับที่พักของคุณ แพ็กเกจ Standard $249 ถ้าอยากได้วิดีโอที่ยาวขึ้น แพ็กเกจ Elevated $499</p></li>
           <li class="jstep reveal"><span class="jicon" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M10 22 L32 36 L54 22"/><rect x="10" y="18" width="44" height="30" rx="4"/></svg></span><span class="jnum" aria-hidden="true">3</span>
-            <h3>ได้วิดีโอภายใน 48 ชั่วโมง</h3><p>ภายใน 48 ชั่วโมง คุณจะได้วิดีโอ Full HD ไม่มีลายน้ำ เวอร์ชันแนวตั้งสำหรับ Reels และเพลงไฟล์ MP3 อยากแก้นิดหน่อย? แก้ได้หนึ่งรอบ ไม่มีค่าใช้จ่ายเพิ่ม</p></li>
+            <h3>คุณได้ดูก่อน</h3><p>ภายใน 48 ชั่วโมง คุณจะได้วิดีโอ Full HD ไม่มีลายน้ำ เวอร์ชันแนวตั้งสำหรับมือถือ และเพลงไฟล์ MP3 อยากแก้นิดหน่อย? แก้ได้หนึ่งรอบ</p></li>
                     <li class="jstep reveal"><span class="jicon" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M32 50 C14 38 10 28 18 20 C24 14 30 18 32 23 C34 18 40 14 46 20 C54 28 50 38 32 50 Z"/></svg></span><span class="jnum" aria-hidden="true">4</span>
-            <h3>แชร์ได้ทุกที่</h3><p>ใช้ได้บนเว็บไซต์ของคุณเองและหน้าจองตรง Instagram และ Reels, TikTok, YouTube โฆษณา และสื่อพิมพ์ Airbnb และ VRBO รองรับวิดีโอไม่สม่ำเสมอ ลองเช็กว่าประกาศของคุณรับวิดีโอได้หรือไม่ หลังชำระเงิน วิดีโอเป็นของคุณ ส่วนเพลงได้สิทธิ์ใช้เชิงพาณิชย์ถาวรสำหรับที่พักของคุณ</p></li>
+            <h3>จ่ายก็ต่อเมื่ออยากเก็บไว้</h3><p>ถ้าชอบ คุณจ่ายครั้งเดียว ผ่าน Western Union หรือคริปโต ผมจะส่งรายละเอียดการชำระเงินจากอีเมล luis@elevatedlisting.co คุณจะได้รู้เสมอว่าเป็นผมจริงๆ จากนั้นวิดีโอก็เป็นของคุณ แชร์ได้บนเว็บไซต์ โซเชียล และทุกที่ที่คุณแนะนำที่พัก</p></li>
           </ol>
         </div>
         <p class="jnote">มีคำถาม? ทักมาได้เลย คนจริงๆ ตอบเอง ก็ผมนี่แหละ Luis</p>
@@ -1232,8 +1275,8 @@
         <div class="paynote">
           <h3>สิ่งที่คุณได้รับ</h3>
           <p>วิดีโอฉบับสมบูรณ์ เวอร์ชันแนวตั้ง และเพลงพร้อมสิทธิ์ใช้งาน ส่งถึงภายใน 48 ชั่วโมง</p>
-          <h3>สิทธิ์ใช้งานเชิงพาณิชย์เต็มรูปแบบสำหรับวิดีโอและเพลง</h3>
-          <p>พอชำระเงินแล้ว วิดีโอจบเป็นของคุณ Luis โอนสิทธิ์ทั้งหมดที่เขามีในวิดีโอ การตัดต่อ และเนื้อเพลงที่เขาเขียนให้คุณ เพลงทำด้วย Suno แผนเสียเงิน Pro หรือ Premier และไฟล์ที่คุณได้รับเป็นไฟล์ดาวน์โหลดอย่างเป็นทางการจาก Suno ไม่เคยใช้รีมิกซ์จากเพลงของผู้ใช้อื่น ตามข้อกำหนดของ Suno (มีผล 3 ก.ย. 2026) คุณได้สิทธิ์ทั้งหมดที่ Luis มีในเพลง พร้อมสิทธิ์ใช้เชิงพาณิชย์ถาวร ทั่วโลก ไม่มีค่าลิขสิทธิ์ เพื่อโปรโมตที่พัก (เว็บไซต์ โซเชียล OTA ที่รับวิดีโอ โฆษณา สื่อพิมพ์) โดยไม่มีค่าใช้จ่ายเพิ่ม เพราะเพลงสร้างด้วย AI จึงไม่มีใครรับประกันได้ว่ามีลิขสิทธิ์ในเพลง หรือไม่มีเพลงคล้ายกันที่อื่น และแต่ละแพลตฟอร์มมีกฎของตัวเองสำหรับเพลง AI โดยปกติผมอาจลงวิดีโอในพอร์ตโฟลิโอ ถ้าไม่ต้องการ แค่อีเมลบอกผม รายละเอียดใน<a href="/terms" style="color:var(--accent)">ข้อตกลง</a> (ภาษาอังกฤษ)</p>
+          <h3>การใช้วิดีโอและเพลง</h3>
+          <p>เมื่อคุณชำระเงินแล้ว วิดีโอที่เสร็จสมบูรณ์จะเป็นของคุณ ส่วนเพลงมาพร้อมสิทธิ์ให้คุณใช้โปรโมตที่พักได้ตลอดไป โดยไม่มีค่าใช้จ่ายเพิ่ม เพลงทำด้วย AI (Suno) ผมจึงรับรองไม่ได้ว่าจะไม่มีเพลงคล้ายกันอยู่ที่อื่น ถ้าไม่อยากให้ผมแสดงวิดีโอของคุณบนเว็บนี้ แค่ส่งอีเมลบอกผม รายละเอียดทั้งหมดอยู่ใน<a href="/terms" style="color:var(--accent)">ข้อกำหนด</a> (ภาษาอังกฤษ)</p>
           <div class="paycallout" id="pay-now">
           <h3>คุณจ่ายหลังจากได้รับทุกอย่างแล้วเท่านั้น</h3>
           <p>ผมส่งแพ็กเกจทั้งหมดให้ก่อน — วิดีโอ HD เพลง และไฟล์ คุณจ่ายเมื่อได้รับแล้วเท่านั้น แพ็กเกจ Standard $249, Elevated $499 หรือราคางานสั่งทำที่ตกลงกันไว้</p>
@@ -1241,12 +1284,24 @@
           <p class="pp-cta"><a class="btn btn-buy book" href="#contact" data-msg="อยากได้แพ็กเกจ Standard ($249) นี่คือลิงก์ประกาศ:">รับวิดีโอ — $249</a></p>
           <p class="buy-now-methods">คุณจ่ายหลังจากได้รับทุกอย่างแล้วเท่านั้น</p>
           
-          <p class="small">การจ่ายด้วยบัตรโดยตรงกำลังจะมา ดูเพิ่มที่ <a href="/th/pay">elevatedlisting.co/th/pay</a></p>
+          <p class="small">วิธีชำระเงิน: <a href="/th/pay">elevatedlisting.co/th/pay</a></p>
           </div>
         </div>
 
         <div class="faq" id="faq">
           <h3>คำถามที่เจ้าของที่พักถามบ่อย</h3>
+          <details>
+            <summary>ฉันจะได้อะไรบ้าง?</summary>
+            <p>วิดีโอ Full HD (แนวนอน 16:9) เวอร์ชันแนวตั้งสำหรับมือถือและ Reels เพลงไฟล์ MP3 พร้อมเนื้อร้อง และแก้รายละเอียดเล็กๆ ได้หนึ่งรอบ ทุกอย่างส่งถึงภายใน 48 ชั่วโมง ก่อนที่คุณจะจ่ายเงินใดๆ แพ็กเกจ Standard $249 ส่วน Elevated $499 ได้เพิ่มวิดีโอที่ยาวขึ้น คลิปสั้นสำหรับโฆษณา แก้ได้สามรอบ และเพลงอีกหนึ่งเวอร์ชัน</p>
+          </details>
+          <details>
+            <summary>ถ้าไม่ชอบล่ะ?</summary>
+            <p>คุณก็ไม่ต้องจ่าย คุณจ่ายก็ต่อเมื่ออยากเก็บวิดีโอไว้ ถ้ามีตรงไหนยังไม่ถูกใจ บอกผมได้เลย ผมจะแก้ให้ในการแก้ไขหนึ่งรอบที่รวมอยู่แล้ว</p>
+          </details>
+          <details>
+            <summary>ขอไม่รับอีเมลจากคุณได้ไหม?</summary>
+            <p>ได้ครับ ถ้าคุณได้รับอีเมลจากผมและไม่อยากได้รับอีก ให้ตอบกลับว่า STOP หรือส่งอีเมลถึง <a href="mailto:luis@elevatedlisting.co?subject=STOP" style="color:var(--accent)">luis@elevatedlisting.co</a> โดยใส่หัวข้อว่า STOP แล้วผมจะไม่ติดต่อคุณอีก ถ้าผมทำวิดีโอให้ที่พักของคุณโดยที่คุณไม่ได้ขอ และคุณอยากให้ลบออก ส่งอีเมลมาบอกผม แล้วผมจะลบให้</p>
+          </details>
           <details>
             <summary>ใช้วิดีโอได้ที่ไหนบ้าง?</summary>
             <p>ทุกที่ที่คุณโปรโมตที่พัก: เว็บไซต์ของคุณเอง Instagram TikTok Facebook YouTube โฆษณาและสิ่งพิมพ์ รวมถึงแพลตฟอร์มจองที่พักที่รองรับวิดีโอ Airbnb รองรับวิดีโอในประกาศได้จำกัด จึงควรเช็กว่าแพลตฟอร์มของคุณรับอะไรได้บ้าง เวอร์ชันแนวตั้งทำมาสำหรับ Reels และ Stories</p>
@@ -1265,7 +1320,7 @@
           </details>
           <details>
             <summary>จ่ายเงินอย่างไร?</summary>
-            <p>ชำระผ่าน Western Union (รับเงินสดที่ลาว ผู้รับคือ MATS LUDVIG LINDBERG) หรือคริปโตเหรียญใดก็ได้ รวมถึงสเตเบิลคอยน์อย่าง USDC ตอบอีเมลหรือใช้แบบฟอร์มติดต่อ แล้วผมจะส่งรายละเอียดให้ แพ็กเกจ Standard $249, Elevated $499 ส่วนงานสั่งทำตามราคาที่ตกลงกัน การจ่ายด้วยบัตรโดยตรงกำลังจะมา ดูเพิ่มที่ <a href="/th/pay" style="color:var(--accent)">elevatedlisting.co/th/pay</a></p>
+            <p>ชำระผ่าน Western Union (รับเงินสดที่ลาว ผู้รับคือ MATS LUDVIG LINDBERG) หรือคริปโตเหรียญใดก็ได้ รวมถึงสเตเบิลคอยน์อย่าง USDC ตอบอีเมลหรือใช้แบบฟอร์มติดต่อ แล้วผมจะส่งรายละเอียดให้ แพ็กเกจ Standard $249, Elevated $499 ส่วนงานสั่งทำตามราคาที่ตกลงกัน ดูเพิ่มที่ <a href="/th/pay" style="color:var(--accent)">elevatedlisting.co/th/pay</a></p>
           </details>
         </div>
       </div>
@@ -1302,7 +1357,7 @@
                 <input id="c-email" name="email" type="email" autocomplete="email" required />
               </div>
               <div class="field">
-                <label for="c-listing">ลิงก์ประกาศ</label>
+                <label for="c-listing">ลิงก์ประกาศ <span style="color:var(--mute);font-weight:300;text-transform:none;letter-spacing:0">(ไม่บังคับ)</span></label>
                 <input id="c-listing" name="listing_url" type="url" placeholder="https://www.airbnb.com/rooms/…" />
               </div>
                                           <div class="field">
@@ -1332,6 +1387,7 @@
               </div>
               <button class="btn" type="submit">ส่งลิงก์ประกาศที่พักมาให้ผม</button>
               <p class="note">ข้อความจะส่งตรงเข้ากล่องจดหมาย Elevated Listing หรืออีเมลมาที่ <a href="mailto:luis@elevatedlisting.co" style="color:var(--accent)">luis@elevatedlisting.co</a>.</p>
+              <p class="note privacy-note">ผมใช้ข้อมูลที่คุณส่งมาเพื่อตอบกลับคุณและทำวิดีโอให้คุณเท่านั้น และไม่ขายข้อมูลของคุณเด็ดขาด <a href="/privacy" style="color:var(--accent)">นโยบายความเป็นส่วนตัว</a> (ภาษาอังกฤษ).</p>
             </div>
             <p class="thanks">ได้รับแล้วครับ! เดี๋ยวผมตอบกลับจาก luis@elevatedlisting.co</p>
           </form>

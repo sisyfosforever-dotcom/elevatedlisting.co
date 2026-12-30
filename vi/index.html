@@ -728,7 +728,7 @@
       .nav { flex-wrap: wrap; row-gap: .55rem; }
       .nav-links { flex: 1 1 100%; width: 100%; }
       .nav-links .btn { max-width: none; flex: 1 1 auto; font-size: .86rem; padding: .62rem .9rem; }
-      .fgrid { grid-template-columns: 1fr !important; gap: 1rem; }
+      .fgrid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: .7rem; }
       .ftitle { font-size: 1.12rem; }
       .fplace { font-size: .9rem; }
       .logo-text { font-size: 1rem; }
@@ -765,7 +765,7 @@
         <a class="hide-sm" href="#contact">Liên hệ</a>
         <div class="lang" role="navigation" aria-label="Ngôn ngữ"><a href="/" hreflang="en" lang="en" title="English">EN</a><span class="dot" aria-hidden="true">·</span><a href="/sv/" hreflang="sv" lang="sv" title="Svenska">SV</a><span class="dot" aria-hidden="true">·</span><a href="/es/" hreflang="es" lang="es" title="Español">ES</a><span class="dot" aria-hidden="true">·</span><a href="/fr/" hreflang="fr" lang="fr" title="Français">FR</a><span class="dot" aria-hidden="true">·</span><a href="/vi/" hreflang="vi" lang="vi" title="Tiếng Việt" aria-current="page">VI</a><span class="dot" aria-hidden="true">·</span><a href="/fi/" hreflang="fi" lang="fi" title="Suomi">FI</a><span class="dot" aria-hidden="true">·</span><a href="/th/" hreflang="th" lang="th" title="ไทย">TH</a></div>
         <details class="lang-sm"><summary aria-label="Ngôn ngữ: Tiếng Việt">VI</summary><div class="lang-menu"><a href="/" hreflang="en" lang="en">English <span>EN</span></a><a href="/sv/" hreflang="sv" lang="sv">Svenska <span>SV</span></a><a href="/es/" hreflang="es" lang="es">Español <span>ES</span></a><a href="/fr/" hreflang="fr" lang="fr">Français <span>FR</span></a><a href="/vi/" hreflang="vi" lang="vi" aria-current="page">Tiếng Việt <span>VI</span></a><a href="/fi/" hreflang="fi" lang="fi">Suomi <span>FI</span></a><a href="/th/" hreflang="th" lang="th">ไทย <span>TH</span></a></div></details>
-        <a class="navpay" href="/vi/pay" style="color:var(--accent);font-weight:500;margin-right:.75rem">Pay</a><a class="btn btn-buy book" href="#contact" data-msg="Mình muốn gói Standard ($249). Đây là link bài đăng:">Nhận phim</a>
+        <a class="navpay" href="/vi/pay" style="color:var(--accent);font-weight:500;margin-right:.75rem">Thanh toán</a><a class="btn btn-buy book" href="#contact" data-msg="Mình muốn gói Standard ($249). Đây là link bài đăng:">Nhận phim</a>
       </nav>
     </div>
   </header>
@@ -777,27 +777,18 @@
         <div class="eyebrow">Luis từ Thụy Điển · Phim & nhạc tự sáng tác</div>
         <h1>Chỗ ở của bạn, thành một phim ngắn với bài hát riêng.</h1>
         <p class="hero-lead" style="color:var(--ink);font-weight:400">Mình lấy chính những tấm ảnh thật của chỗ ở và dựng thành một phim ngắn đậm chất điện ảnh, rồi viết một bài hát riêng về kỳ nghỉ ở đó. Bạn nhận cả bản ngang và bản dọc, sẵn sàng cho trang cho thuê, website và mạng xã hội.</p>
-        <p class="hero-offer"><strong>$249, trả một lần.</strong> Bạn chỉ thanh toán sau khi đã nhận đủ tất cả — phim hoàn chỉnh, bản dọc và bài hát kèm giấy phép.</p>
-        <div class="buy-now-panel" id="buy-now">
+        <p class="hero-offer"><strong>$249, trả một lần.</strong> Bạn nhận phim full HD, một bản dọc cho điện thoại và bài hát kèm lời. Bạn xem hết trước, và chỉ thanh toán nếu muốn giữ lại.</p>
+        <div class="hero-actions">
           <a class="btn btn-buy book" href="#contact" data-msg="Mình muốn gói Standard ($249). Đây là link bài đăng:">Nhận phim — $249</a>
-          <p class="buy-now-methods">Bạn chỉ thanh toán sau khi đã nhận đủ tất cả.</p>
-          <p class="buy-now-get">Phim hoàn chỉnh, bản dọc và bài hát kèm giấy phép — trong vòng 48 giờ.</p>
+          <a class="btn btn-ghost" href="#films">Xem thêm phim</a>
         </div>
-        <div class="hero-actions" style="margin-bottom:.5rem">
-          <a class="btn btn-buy book" href="#contact" data-msg="Mình muốn gói Standard ($249). Đây là link bài đăng:">Nhận phim — $249</a>
-          <a class="btn book" href="#contact" data-msg="Chào Luis! Mình muốn mua một phim Elevated Listing. Đây là link bài đăng:">Gửi mình link bài đăng của bạn</a>
-        </div>
-        <p class="hero-note" id="ai-note"><strong>Nói thật với bạn:</strong> bài hát được làm với sự hỗ trợ của AI (Suno) và đi kèm giấy phép thương mại vĩnh viễn để quảng bá chỗ ở của bạn. Chỉ dùng ảnh thật. Không bịa thêm phòng hay tiện nghi.</p>
+        <p class="hero-note" id="ai-note"><strong>Để bạn biết:</strong> bài hát được viết riêng cho chỗ của bạn với sự hỗ trợ của AI (Suno). Phim chỉ dùng ảnh thật của bạn, nên không bao giờ có phòng hay tiện nghi nào được bịa thêm.</p>
         <p class="hero-lead">Dành cho Airbnb, VRBO, homestay và nhà cho thuê ngắn ngày, từ Marfa, vùng Hill Country ở Texas cho tới một căn tầng hầm ở Toronto.</p>
         <div class="work-media hero-film" data-yt="FLXkCJTmrgQ">
           <button type="button" class="yt-facade" aria-label="Phát Elevated Listing - elevatedlisting.co">
             <img src="https://i.ytimg.com/vi/FLXkCJTmrgQ/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="Elevated Listing showreel – phim" loading="lazy" decoding="async" />
             <span class="yt-play" aria-hidden="true"></span>
           </button>
-        </div>
-        <div class="hero-actions">
-          <a class="btn btn-buy book" href="#contact" data-msg="Mình muốn gói Standard ($249). Đây là link bài đăng:">Nhận phim — $249</a>
-          <a class="btn btn-ghost" href="#films">Xem thêm phim</a>
         </div>
         <p class="pkg-cue"><a href="#packages">Muốn có một phim như vậy cho chỗ của bạn? Xem gói dịch vụ →</a></p>
         <div class="trust">
@@ -861,6 +852,10 @@
         <h2 class="section-title">Phim chọn lọc</h2>
         <p class="section-sub">Vài phim mình thích nhất. Phim nào cũng bắt đầu từ chính ảnh trên bài đăng và một bài hát viết riêng cho nơi đó. Chạm vào ảnh để xem.</p>
         <ul class="fgrid">
+          <li><button class="fcard" type="button" data-yt="MrU4V8dQ9S8" aria-label="Phát Make You Sweat – Toutosen smoke sauna">
+            <span class="fthumb"><img src="https://i.ytimg.com/vi/MrU4V8dQ9S8/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="fplay" aria-hidden="true"></span></span>
+            <span class="ftitle">Make You Sweat</span><span class="fplace">Phòng xông khói Toutosen</span><span class="fcountry">Phần Lan</span>
+          </button></li>
           <li><button class="fcard" type="button" data-yt="_pLDw5KINKY" aria-label="Phát Ranch&#x27;s World – Montana Hill Guest Ranch, South Cariboo, British Columbia">
             <span class="fthumb"><img src="https://i.ytimg.com/vi/_pLDw5KINKY/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="fplay" aria-hidden="true"></span></span>
             <span class="ftitle">Ranch&#x27;s World</span><span class="fplace">Montana Hill Guest Ranch, South Cariboo, British Columbia</span><span class="fcountry">Canada</span>
@@ -873,22 +868,70 @@
             <span class="fthumb"><img src="https://i.ytimg.com/vi/HJNe1U8_L2w/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="fplay" aria-hidden="true"></span></span>
             <span class="ftitle">Light My Fire</span><span class="fplace">Saugerties Lighthouse B&amp;B, Hudson River, New York</span><span class="fcountry">Mỹ</span>
           </button></li>
+          <li><button class="fcard" type="button" data-yt="KobA6oI4MBc" aria-label="Phát Oklahoma in the Rooms – Montford Inn, Norman, Oklahoma">
+            <span class="fthumb"><img src="https://i.ytimg.com/vi/KobA6oI4MBc/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="fplay" aria-hidden="true"></span></span>
+            <span class="ftitle">Oklahoma in the Rooms</span><span class="fplace">Montford Inn, Norman, Oklahoma</span><span class="fcountry">Mỹ</span>
+          </button></li>
+          <li><button class="fcard" type="button" data-yt="_xR692lDRO8" aria-label="Phát A Hundred and Eighteen Years – William Henry Miller Inn, Ithaca, New York">
+            <span class="fthumb"><img src="https://i.ytimg.com/vi/_xR692lDRO8/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="fplay" aria-hidden="true"></span></span>
+            <span class="ftitle">A Hundred and Eighteen Years</span><span class="fplace">William Henry Miller Inn, Ithaca, New York</span><span class="fcountry">Mỹ</span>
+          </button></li>
+          <li><button class="fcard" type="button" data-yt="eVpduJRzlkk" aria-label="Phát Across the Street from Each Other – Viroqua Heritage Inn, Viroqua, Wisconsin">
+            <span class="fthumb"><img src="https://i.ytimg.com/vi/eVpduJRzlkk/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="fplay" aria-hidden="true"></span></span>
+            <span class="ftitle">Across the Street from Each Other</span><span class="fplace">Viroqua Heritage Inn, Viroqua, Wisconsin</span><span class="fcountry">Mỹ</span>
+          </button></li>
           <li><button class="fcard" type="button" data-yt="Gy5infV4EKY" aria-label="Phát Stardust – Stardust Retreat, Coleman, Texas">
             <span class="fthumb"><img src="https://i.ytimg.com/vi/Gy5infV4EKY/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="fplay" aria-hidden="true"></span></span>
             <span class="ftitle">Stardust</span><span class="fplace">Stardust Retreat, Coleman, Texas</span><span class="fcountry">Mỹ</span>
+          </button></li>
+</ul>
+        <details class="more-films"><summary>Thêm phim mình tự làm cho những chỗ mình thích, chưa ai nhờ (25)</summary>
+        <ul class="fgrid">
+          <li><button class="fcard" type="button" data-yt="HbzHq8PV1CY" aria-label="Phát Soldier Beans, Then Skiers – Mad River Inn, Waitsfield, Vermont">
+            <span class="fthumb"><img src="https://i.ytimg.com/vi/HbzHq8PV1CY/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="fplay" aria-hidden="true"></span></span>
+            <span class="ftitle">Soldier Beans, Then Skiers</span><span class="fplace">Mad River Inn, Waitsfield, Vermont</span><span class="fcountry">Mỹ</span>
+          </button></li>
+          <li><button class="fcard" type="button" data-yt="ENhAQ_l4-K0" aria-label="Phát Stagecoach Stop and Tavern – Old Stagecoach Inn, Waterbury, Vermont">
+            <span class="fthumb"><img src="https://i.ytimg.com/vi/ENhAQ_l4-K0/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="fplay" aria-hidden="true"></span></span>
+            <span class="ftitle">Stagecoach Stop and Tavern</span><span class="fplace">Old Stagecoach Inn, Waterbury, Vermont</span><span class="fcountry">Mỹ</span>
+          </button></li>
+          <li><button class="fcard" type="button" data-yt="5m1z0gM7e-Q" aria-label="Phát Seven Years of Stewarts – The Stewart Inn, Wausau, Wisconsin">
+            <span class="fthumb"><img src="https://i.ytimg.com/vi/5m1z0gM7e-Q/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="fplay" aria-hidden="true"></span></span>
+            <span class="ftitle">Seven Years of Stewarts</span><span class="fplace">The Stewart Inn, Wausau, Wisconsin</span><span class="fcountry">Mỹ</span>
+          </button></li>
+          <li><button class="fcard" type="button" data-yt="_Xf3LJw7SzA" aria-label="Phát The Piece They Moved – Belva Lockwood Inn, Owego, New York">
+            <span class="fthumb"><img src="https://i.ytimg.com/vi/_Xf3LJw7SzA/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="fplay" aria-hidden="true"></span></span>
+            <span class="ftitle">The Piece They Moved</span><span class="fplace">Belva Lockwood Inn, Owego, New York</span><span class="fcountry">Mỹ</span>
+          </button></li>
+          <li><button class="fcard" type="button" data-yt="AaghCMcEYaw" aria-label="Phát Laura and Barbara&#x27;s Workshops – Greenville Arms 1889 Inn, Greenville, New York">
+            <span class="fthumb"><img src="https://i.ytimg.com/vi/AaghCMcEYaw/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="fplay" aria-hidden="true"></span></span>
+            <span class="ftitle">Laura and Barbara&#x27;s Workshops</span><span class="fplace">Greenville Arms 1889 Inn, Greenville, New York</span><span class="fcountry">Mỹ</span>
+          </button></li>
+          <li><button class="fcard" type="button" data-yt="IB6yMme10lA" aria-label="Phát Next Door to the Company Store – The Company House, Ducktown, Tennessee">
+            <span class="fthumb"><img src="https://i.ytimg.com/vi/IB6yMme10lA/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="fplay" aria-hidden="true"></span></span>
+            <span class="ftitle">Next Door to the Company Store</span><span class="fplace">The Company House, Ducktown, Tennessee</span><span class="fcountry">Mỹ</span>
+          </button></li>
+          <li><button class="fcard" type="button" data-yt="50x8qTrhKIU" aria-label="Phát The Old Master Bedroom – The Guest House, Dexter, Michigan">
+            <span class="fthumb"><img src="https://i.ytimg.com/vi/50x8qTrhKIU/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="fplay" aria-hidden="true"></span></span>
+            <span class="ftitle">The Old Master Bedroom</span><span class="fplace">The Guest House, Dexter, Michigan</span><span class="fcountry">Mỹ</span>
+          </button></li>
+          <li><button class="fcard" type="button" data-yt="CrWQ4iPvgYM" aria-label="Phát The Guests Who Bought the Inn – Heartstone Inn, Eureka Springs, Arkansas">
+            <span class="fthumb"><img src="https://i.ytimg.com/vi/CrWQ4iPvgYM/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="fplay" aria-hidden="true"></span></span>
+            <span class="ftitle">The Guests Who Bought the Inn</span><span class="fplace">Heartstone Inn, Eureka Springs, Arkansas</span><span class="fcountry">Mỹ</span>
+          </button></li>
+          <li><button class="fcard" type="button" data-yt="tNQlsHZkVLk" aria-label="Phát Call Maureen – T.C. Smith Historic Inn, Lake Geneva, Wisconsin">
+            <span class="fthumb"><img src="https://i.ytimg.com/vi/tNQlsHZkVLk/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="fplay" aria-hidden="true"></span></span>
+            <span class="ftitle">Call Maureen</span><span class="fplace">T.C. Smith Historic Inn, Lake Geneva, Wisconsin</span><span class="fcountry">Mỹ</span>
+          </button></li>
+          <li><button class="fcard" type="button" data-yt="7_mZNN5z1OQ" aria-label="Phát Found on Zillow – Port Austin Bed and Breakfast, Port Austin, Michigan">
+            <span class="fthumb"><img src="https://i.ytimg.com/vi/7_mZNN5z1OQ/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="fplay" aria-hidden="true"></span></span>
+            <span class="ftitle">Found on Zillow</span><span class="fplace">Port Austin Bed and Breakfast, Port Austin, Michigan</span><span class="fcountry">Mỹ</span>
           </button></li>
           <li><button class="fcard" type="button" data-yt="A4msgpOs3TA" aria-label="Phát Too Much Mirror – Notestone Reserve, Hocking Hills, Ohio">
             <span class="fthumb"><img src="https://i.ytimg.com/vi/A4msgpOs3TA/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="fplay" aria-hidden="true"></span></span>
             <span class="ftitle">Too Much Mirror</span><span class="fplace">Notestone Reserve, Hocking Hills, Ohio</span><span class="fcountry">Mỹ</span>
           </button></li>
-        </ul>
-        <details class="more-films"><summary>Thêm phim mình tự làm cho những chỗ mình thích, chưa ai nhờ (15)</summary>
-        <ul class="fgrid">
-          <li><button class="fcard" type="button" data-yt="MrU4V8dQ9S8" aria-label="Phát Make You Sweat – Toutosen smoke sauna">
-            <span class="fthumb"><img src="https://i.ytimg.com/vi/MrU4V8dQ9S8/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="fplay" aria-hidden="true"></span></span>
-            <span class="ftitle">Make You Sweat</span><span class="fplace">Phòng xông khói Toutosen</span><span class="fcountry">Phần Lan</span>
-          </button></li>
-          <li><button class="fcard" type="button" data-yt="QS8EtZkXTr4" aria-label="Phát Purple Row – Lavender Row B&amp;B, Outram, Otago">
+                    <li><button class="fcard" type="button" data-yt="QS8EtZkXTr4" aria-label="Phát Purple Row – Lavender Row B&amp;B, Outram, Otago">
             <span class="fthumb"><img src="https://i.ytimg.com/vi/QS8EtZkXTr4/maxresdefault.jpg" onerror="this.onerror=null;this.src=this.src.replace('maxresdefault','hqdefault')" alt="" loading="lazy" decoding="async" width="1280" height="720"><span class="fplay" aria-hidden="true"></span></span>
             <span class="ftitle">Purple Row</span><span class="fplace">Lavender Row B&amp;B, Outram, Otago</span><span class="fcountry">New Zealand</span>
           </button></li>
@@ -1136,13 +1179,13 @@
           <svg class="jthread" viewBox="0 0 100 1000" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M50 0 C 90 100, 10 200, 50 300 S 90 500, 50 600 S 10 800, 50 1000"/></svg>
           <ol class="jlist">
           <li class="jstep reveal"><span class="jicon" aria-hidden="true"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="22"/><path d="M27 22 L44 32 L27 42 Z"/></svg></span><span class="jnum" aria-hidden="true">1</span>
-            <h3>Chọn gói</h3><p>Standard $249. Elevated $499. Gói tùy chỉnh báo giá khi bạn hỏi.</p></li>
+            <h3>Gửi mình link bài đăng</h3><p>Dùng biểu mẫu bên dưới, hoặc cứ gửi email cho mình. Nếu mình đã gửi phim cho bạn rồi thì chỉ cần trả lời email đó.</p></li>
           <li class="jstep reveal"><span class="jicon" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M14 34 L27 46 L50 18"/></svg></span><span class="jnum" aria-hidden="true">2</span>
-            <h3>Nhận phim trước</h3><p>Tôi gửi toàn bộ gói trước — phim HD, bài hát và các tệp. Bạn chỉ thanh toán khi đã có chúng. Gói Standard $249; Elevated $499; báo giá riêng theo giá đã thống nhất.</p></li>
+            <h3>Mình làm phim và bài hát cho bạn</h3><p>Mình dựng phim từ chính ảnh của bạn và viết một bài hát về chỗ của bạn. Gói Standard $249. Nếu bạn muốn phim dài hơn, gói Elevated $499.</p></li>
           <li class="jstep reveal"><span class="jicon" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M10 22 L32 36 L54 22"/><rect x="10" y="18" width="44" height="30" rx="4"/></svg></span><span class="jnum" aria-hidden="true">3</span>
-            <h3>Nhận phim trong 48 giờ</h3><p>Trong vòng 48 giờ: phim full HD không watermark, một bản dọc cho Reels và bài hát dạng MP3. Muốn chỉnh chút xíu? Có sẵn một lần chỉnh sửa.</p></li>
+            <h3>Bạn xem trước đã</h3><p>Trong vòng 48 giờ, bạn nhận phim full HD không watermark, một bản dọc cho điện thoại và bài hát dạng MP3. Muốn chỉnh chút xíu? Đã có sẵn một lần chỉnh sửa.</p></li>
                     <li class="jstep reveal"><span class="jicon" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M32 50 C14 38 10 28 18 20 C24 14 30 18 32 23 C34 18 40 14 46 20 C54 28 50 38 32 50 Z"/></svg></span><span class="jnum" aria-hidden="true">4</span>
-            <h3>Chia sẻ khắp nơi</h3><p>Dùng trên website riêng và trang đặt phòng trực tiếp của bạn, Instagram và Reels, TikTok, YouTube, quảng cáo và ấn phẩm. Airbnb và VRBO hỗ trợ video không đồng đều, nên bạn hãy kiểm tra xem bài đăng của mình nhận được gì. Sau khi thanh toán, phim là của bạn, còn bài hát đi kèm giấy phép thương mại vĩnh viễn cho chỗ ở của bạn.</p></li>
+            <h3>Bạn chỉ trả tiền nếu giữ phim</h3><p>Nếu bạn thích, bạn trả một lần, qua Western Union hoặc crypto. Mình sẽ gửi thông tin thanh toán từ địa chỉ luis@elevatedlisting.co, để bạn luôn biết đó là mình. Sau đó phim là của bạn, tha hồ chia sẻ trên website, mạng xã hội và bất cứ nơi nào bạn giới thiệu chỗ của mình.</p></li>
           </ol>
         </div>
         <p class="jnote">Có thắc mắc? Cứ nhắn mình. Người thật trả lời hẳn hoi: chính mình, Luis.</p>
@@ -1230,8 +1273,8 @@
         <div class="paynote">
           <h3>Bạn nhận được gì</h3>
           <p>Phim hoàn chỉnh, bản dọc và bài hát có giấy phép được giao trong vòng 48 giờ.</p>
-          <h3>Giấy phép thương mại trọn gói cho phim và bài hát</h3>
-          <p>Sau khi thanh toán, phim hoàn thiện là của bạn: Luis chuyển giao cho bạn mọi quyền anh ấy có đối với phim, phần dựng và lời bài hát anh ấy viết. Bài hát làm bằng Suno gói trả phí Pro hoặc Premier, và file bạn nhận là bản Download chính thức từ Suno; không bao giờ dùng bản remix bài hát của người dùng khác. Theo Điều khoản Suno (hiệu lực từ 3 tháng 9 năm 2026), bạn nhận mọi quyền Luis có đối với bài hát, cùng giấy phép thương mại vĩnh viễn, toàn cầu, miễn phí bản quyền để quảng bá chỗ ở (website, mạng xã hội, OTA cho phép video, quảng cáo, ấn phẩm) không phụ phí. Vì bài hát do AI tạo, không ai có thể cam kết rằng bài hát có bản quyền hay không có bài tương tự ở nơi khác, và mỗi nền tảng có quy định riêng về nhạc AI. Mặc định mình có thể đưa phim vào portfolio; nếu không muốn, bạn chỉ cần email cho mình. Chi tiết trong phần <a href="/terms" style="color:var(--accent)">điều khoản</a> (tiếng Anh).</p>
+          <h3>Dùng phim và bài hát</h3>
+          <p>Khi bạn đã thanh toán, phim hoàn chỉnh là của bạn. Bài hát đi kèm giấy phép cho bạn dùng để quảng bá chỗ ở mãi mãi, không mất thêm phí. Bài hát được làm bằng AI (Suno), nên mình không thể hứa là không có bài nào giống vậy ở nơi khác. Nếu bạn không muốn mình đăng phim của bạn trên trang này, chỉ cần email cho mình. Chi tiết đầy đủ có trong <a href="/terms" style="color:var(--accent)">điều khoản</a> (bản tiếng Anh).</p>
           <div class="paycallout" id="pay-now">
           <h3>Bạn chỉ thanh toán sau khi đã nhận đủ tất cả</h3>
           <p>Tôi gửi toàn bộ gói trước — phim HD, bài hát và các tệp. Bạn chỉ thanh toán khi đã có chúng. Gói Standard $249, Elevated $499, hoặc giá riêng đã thống nhất.</p>
@@ -1239,12 +1282,24 @@
           <p class="pp-cta"><a class="btn btn-buy book" href="#contact" data-msg="Mình muốn gói Standard ($249). Đây là link bài đăng:">Nhận phim — $249</a></p>
           <p class="buy-now-methods">Bạn chỉ thanh toán sau khi đã nhận đủ tất cả.</p>
           
-          <p class="small">Thanh toán bằng thẻ trực tiếp sắp có. Thêm tại <a href="/vi/pay">elevatedlisting.co/vi/pay</a>.</p>
+          <p class="small">Cách thanh toán: <a href="/vi/pay">elevatedlisting.co/vi/pay</a>.</p>
           </div>
         </div>
 
         <div class="faq" id="faq">
           <h3>Chủ nhà hay hỏi</h3>
+          <details>
+            <summary>Mình nhận được những gì?</summary>
+            <p>Phim full HD (bản ngang 16:9), một bản dọc cho điện thoại và Reels, bài hát dạng MP3 kèm lời, và một lần chỉnh sửa nhỏ. Tất cả đến trong vòng 48 giờ, trước khi bạn trả bất kỳ khoản nào. Gói Standard $249. Gói Elevated $499 có thêm phim dài hơn, các bản ngắn để chạy quảng cáo, ba lần chỉnh sửa và một phiên bản thứ hai của bài hát.</p>
+          </details>
+          <details>
+            <summary>Nếu mình không thích thì sao?</summary>
+            <p>Thì bạn không phải trả gì cả. Bạn chỉ trả tiền nếu muốn giữ phim. Nếu có chỗ nào chưa ưng, cứ nói với mình, mình sẽ sửa trong lần chỉnh sửa đã có sẵn.</p>
+          </details>
+          <details>
+            <summary>Mình có thể không nhận email của bạn nữa không?</summary>
+            <p>Được chứ. Nếu bạn nhận được email từ mình mà không muốn nhận thêm, hãy trả lời STOP, hoặc email tới <a href="mailto:luis@elevatedlisting.co?subject=STOP" style="color:var(--accent)">luis@elevatedlisting.co</a> với tiêu đề STOP, mình sẽ không liên hệ lại nữa. Nếu mình đã làm một phim về chỗ của bạn mà bạn không nhờ, và bạn muốn gỡ xuống, cứ email cho mình, mình sẽ gỡ.</p>
+          </details>
           <details>
             <summary>Có thể dùng phim ở đâu?</summary>
             <p>Ở bất cứ đâu bạn quảng bá chỗ ở: website riêng, Instagram, TikTok, Facebook, YouTube, quảng cáo, ấn phẩm in, và các nền tảng đặt phòng cho phép video. Airbnb hỗ trợ video trong bài đăng khá hạn chế, nên bạn hãy kiểm tra xem nền tảng của mình nhận những gì. Bản dọc được làm cho Reels và Stories.</p>
@@ -1263,7 +1318,7 @@
           </details>
           <details>
             <summary>Thanh toán thế nào?</summary>
-            <p>Qua Western Union (nhận tiền mặt tại Lào; người nhận là MATS LUDVIG LINDBERG) hoặc crypto bằng bất kỳ loại coin nào, kể cả stablecoin như USDC. Trả lời hoặc dùng biểu mẫu liên hệ, tôi sẽ gửi chi tiết. Gói Standard $249, Elevated $499, còn báo giá riêng theo giá đã thống nhất. Thanh toán bằng thẻ trực tiếp sắp có. Thêm tại <a href="/vi/pay" style="color:var(--accent)">elevatedlisting.co/vi/pay</a>.</p>
+            <p>Qua Western Union (nhận tiền mặt tại Lào; người nhận là MATS LUDVIG LINDBERG) hoặc crypto bằng bất kỳ loại coin nào, kể cả stablecoin như USDC. Trả lời hoặc dùng biểu mẫu liên hệ, tôi sẽ gửi chi tiết. Gói Standard $249, Elevated $499, còn báo giá riêng theo giá đã thống nhất. Thêm tại <a href="/vi/pay" style="color:var(--accent)">elevatedlisting.co/vi/pay</a>.</p>
           </details>
         </div>
       </div>
@@ -1300,7 +1355,7 @@
                 <input id="c-email" name="email" type="email" autocomplete="email" required />
               </div>
               <div class="field">
-                <label for="c-listing">Link bài đăng</label>
+                <label for="c-listing">Link bài đăng <span style="color:var(--mute);font-weight:300;text-transform:none;letter-spacing:0">(không bắt buộc)</span></label>
                 <input id="c-listing" name="listing_url" type="url" placeholder="https://www.airbnb.com/rooms/…" />
               </div>
                                           <div class="field">
@@ -1330,6 +1385,7 @@
               </div>
               <button class="btn" type="submit">Gửi mình link bài đăng của bạn</button>
               <p class="note">Tin nhắn sẽ tới thẳng hộp thư Elevated Listing. Hoặc email cho <a href="mailto:luis@elevatedlisting.co" style="color:var(--accent)">luis@elevatedlisting.co</a>.</p>
+              <p class="note privacy-note">Mình chỉ dùng những gì bạn gửi để trả lời bạn và làm phim cho bạn. Mình không bao giờ bán thông tin của bạn. <a href="/privacy" style="color:var(--accent)">Chính sách bảo mật</a> (tiếng Anh).</p>
             </div>
             <p class="thanks">Nhận rồi nhé! Mình sẽ trả lời từ luis@elevatedlisting.co.</p>
           </form>
